@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/IMAGE_PLACEHOLDER_FACE", "destination": "/Waveshine.png" },
+    { "source": "/IMAGE_PLACEHOLDER_FRIEND", "destination": "/MessiAvut292.png" }
+  ]
+}
