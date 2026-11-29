@@ -254,6 +254,7 @@ h1 span { display: block; color: var(--yellow); }
   h1 { -webkit-text-stroke-width: 5px; }
 }
 </style>
+<link rel="stylesheet" href="leaderboard.css">
 </head>
 <body>
 
@@ -342,7 +343,7 @@ h1 span { display: block; color: var(--yellow); }
 <script>
 (() => {
   const DURATION = 45000;
-  const IMG = 'IMAGE_PLACEHOLDER_FACE';
+  const IMG = 'Waveshine.png';
 
   const CATS = {
     ban:  { name: 'bans',     color: '#ff4b5c', pool: ['false ban', 'ban happy', 'banned MessiAvut292'] },
@@ -353,7 +354,7 @@ h1 span { display: block; color: var(--yellow); }
   const CAT_KEYS = Object.keys(CATS);
   const RANKS = [[0, 'appeal pending'], [100, 'ban evader'], [250, 'hammer certified'], [450, 'justice enjoyer'], [700, 'appeals court champion']];
 
-  const FRIEND_SVG = '<img src="IMAGE_PLACEHOLDER_FRIEND" alt="" draggable="false" style="display:block;width:100%;height:auto">';
+  const FRIEND_SVG = '<img src="MessiAvut292.png" alt="" draggable="false" style="display:block;width:100%;height:auto">';
 
   const $ = (id) => document.getElementById(id);
   const board = $('board'), hammer = $('hammer');
@@ -633,5 +634,6 @@ h1 span { display: block; color: var(--yellow); }
 })();
 </script>
 
+<script src="leaderboard.js" defer></script>
 </body>
 </html>
